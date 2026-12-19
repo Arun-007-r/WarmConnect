@@ -78,11 +78,7 @@ export default function HomePage() {
                   </Button>
                 </Link>
                 <Link to="/dashboard">
-                  <Button
-                    variant="outline"
-                    size="lg"
-                    className="border-ice-300 bg-transparent text-white hover:bg-navy-800"
-                  >
+                  <Button variant="outlineLight" size="lg">
                     View Dashboard
                   </Button>
                 </Link>

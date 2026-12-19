@@ -3,6 +3,8 @@ const VARIANTS = {
   secondary: 'bg-ice-100 text-navy-800 hover:bg-ice-200 focus-visible:ring-ice-400',
   outline:
     'border border-ice-300 bg-white text-navy-800 hover:bg-ice-50 focus-visible:ring-ice-400',
+  outlineLight:
+    'border border-ice-300 bg-transparent text-white hover:bg-navy-800 focus-visible:ring-ice-300',
   danger: 'bg-red-600 text-white hover:bg-red-700 focus-visible:ring-red-500',
 };
 
